@@ -3,13 +3,12 @@
 gagag
 我
 我
-为
+改
 ag
 a
 gaga
 1
 1
 1
-1
-2
+3
 ending
